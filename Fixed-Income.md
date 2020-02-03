@@ -14,7 +14,8 @@
 * Asset-allocation or fixed income ETFs
 
 # Inverstment Strategies
-## **Laddering Strategy** offers steady interest income through the investment in a series of short-term bonds. As bonds mature, the portfolio manager reinvests the returned principal into new short-term bonds extending the ladder. This method allows the investor to have access to ready capital and avoid losing out on rising market interest rates.
+## Laddering Strategy
+**Laddering Strategy** offers steady interest income through the investment in a series of short-term bonds. As bonds mature, the portfolio manager reinvests the returned principal into new short-term bonds extending the ladder. This method allows the investor to have access to ready capital and avoid losing out on rising market interest rates.
 
 # Summary
 ## Pros
