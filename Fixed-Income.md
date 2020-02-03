@@ -4,8 +4,9 @@
 * **Bond Duration**
    * YTM calculation assumes that **all payments** received **are reinvested at the exact same rate** as the original bond's coupon rate. If interest rates fall, the interest payments and principal that investors receive will have to be reinvested at lower rates.
    * **Duration** is the number of years from its purchase date required to recover the true cost of a bond, considering the present value of all coupon and principal payments received in the future.
-   * Duration can be used to compare bonds with different issue and maturity dates, coupon rates, and yields to maturity.
-   * If rates move up by one percentage point, for example, from 6% to 7%, the price of a bond with a duration of 5 years will move down by 5%, while a bond with a duration of 10 years will move down by about 10%. 
+   * Duration can be **used to compare bonds** with different issue and maturity dates, coupon rates, and yields to maturity.
+   * **How it works?** If rates move up by one percentage point, for example, from 6% to 7%, the price of a bond with a duration of 5 years will move down by 5%, while a bond with a duration of 10 years will move down by about 10%. 
+   * **Why it is important?** You can make an investment decison based on your **interest rate expectation** and **duration**
 
 # Types of Fixed Income Products
 * Treasury bills (T-bill) 
