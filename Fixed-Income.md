@@ -8,7 +8,7 @@
    * Duration can be **used to compare bonds** with different issue and maturity dates, coupon rates, and yields to maturity.
    * **How it works?** If rates move up by one percentage point, for example, from 6% to 7%, the price of a bond with a duration of 5 years will move down by 5%, while a bond with a duration of 10 years will move down by about 10%. 
    * **Why it is important?** You can make an investment decison based on your **interest rate expectation** and **duration**
-* **Bond Duration** [Modified duration]
+* **Bond Duration** [Modified duration]  It determines how much the Macaulau duration would change for each percentage point change in the yield.
 * Accrued Interest - 
 
 
