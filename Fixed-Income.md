@@ -18,27 +18,31 @@
 
 
 # Types of Fixed Income Products
-* Treasury bills (T-bill) 
-* Treasury notes (T-note)
-* The Treasury bond (T-bond) 
+* Government
+    * Treasury bills (T-bill) 
+    * Treasury notes (T-note)
+     * The Treasury bond (T-bond)
+* Supranational bond (aka "supra") -  from the World Bank or similar
 * Treasury Inflation-Protected Securities (TIPS)
 * Municipal bonds
 * Corporate bonds 
-* Junk bonds (aka high-yield bonds)
 * Certificate of deposit (CD)
 * Fixed income mutual funds
 * Asset-allocation or fixed income ETFs
+
 # Types by feature
 * Fixed rate bonds
 * Floating rate notes
 * Zero-coupon bonds
 * Convertible bonds (aka hybrid securities)
 * Exchangeable bonds (not only issuer stock)
-* 
-* 
-* 
-* 
-
+* Inflation-indexed bonds
+* Junk bonds (aka high-yield bonds)
+* Asset-backed securities: like mortgage-backed securities (MBSs), collateralized mortgage obligations (CMOs), collateralized debt obligations (CDOs) 
+* Covered bonds (assets are on issuer account)
+* Subordinated bonds
+* Perpetual bonds (aka perpetuities aka 'Perps') - no maturity date
+* Methuselah > 50 years
 
 # Inverstment Strategies
 ## Laddering Strategy
