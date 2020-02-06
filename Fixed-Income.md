@@ -28,6 +28,17 @@
 * Certificate of deposit (CD)
 * Fixed income mutual funds
 * Asset-allocation or fixed income ETFs
+# Types by feature
+* Fixed rate bonds
+* Floating rate notes
+* Zero-coupon bonds
+* Convertible bonds (aka hybrid securities)
+* Exchangeable bonds (not only issuer stock)
+* 
+* 
+* 
+* 
+
 
 # Inverstment Strategies
 ## Laddering Strategy
