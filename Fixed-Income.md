@@ -2,12 +2,13 @@
 * **Fixed Income (FI)** is a type of investment security that pays investors fixed interest payments until its maturity date. 
 * **Yield to maturity (YTM)** is the total return anticipated on a bond if the bond is held until it matures. YTM is used to compare the values of bonds with different issue and maturity dates, coupon rates, and par values.
 * **Maturity** is just time until the par value is repayed
-* **Bond Duration**
+* **Bond Duration** [Macaulay duration]
    * YTM calculation assumes that **all payments** received **are reinvested at the exact same rate** as the original bond's coupon rate. If interest rates fall, the interest payments and principal that investors receive will have to be reinvested at lower rates.
    * **Duration** is the number of years from its purchase date required to recover the true cost of a bond, considering the present value of all coupon and principal payments received in the future.
    * Duration can be **used to compare bonds** with different issue and maturity dates, coupon rates, and yields to maturity.
    * **How it works?** If rates move up by one percentage point, for example, from 6% to 7%, the price of a bond with a duration of 5 years will move down by 5%, while a bond with a duration of 10 years will move down by about 10%. 
    * **Why it is important?** You can make an investment decison based on your **interest rate expectation** and **duration**
+* **Bond Duration** [Modified duration]
 * Accrued Interest - 
 
 
