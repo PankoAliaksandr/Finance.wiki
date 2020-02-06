@@ -43,6 +43,11 @@
 * Subordinated bonds
 * Perpetual bonds (aka perpetuities aka 'Perps') - no maturity date
 * Methuselah > 50 years
+* Lottery bonds 
+* Serial bond (Ex. $100,000, 5-year serial bond would mature in a $20,000 annuity over a 5-year interval)
+* Revenue bond is connected to a source of a cash flow
+* Retail bonds
+* Bonds in foreign currencies (ex. Eurodollar bond, a U.S. dollar-denominated bond issued by a non-U.S. entity outside the U.S)
 
 # Inverstment Strategies
 ## Laddering Strategy
