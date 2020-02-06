@@ -9,7 +9,12 @@
    * **How it works?** If rates move up by one percentage point, for example, from 6% to 7%, the price of a bond with a duration of 5 years will move down by 5%, while a bond with a duration of 10 years will move down by about 10%. 
    * **Why it is important?** You can make an investment decison based on your **interest rate expectation** and **duration**
 * **Bond Duration** [Modified duration]  It determines how much the Macaulau duration would change for each percentage point change in the yield.
-* Accrued Interest - 
+* **Bond Duration** [Effective duration] Effective duration calculates the expected price decline for a bond when interest rates rise by 1%. 
+* **Accrued Interest** - Accrued interest is the amount of interest earned on a debt, such as a bond, but not yet collected.
+* **Callable Bonds** - issuer can call a bond back earlier.
+* **Puttable Bond** - holder the right to force the issuer to repay the bond before the maturity date.
+* **Types of Dates to execute the option** - Bermudan(sev.), European(1), American(all),"death"
+* **Sinkable bond** is a bond protected by the sinking fund. That enables a feature of scheduled amortization. Bond is paid not when it matures, but yearly. For example, 10-years sinkable bond will be paid 1/10 each year.
 
 
 # Types of Fixed Income Products
