@@ -18,6 +18,7 @@
 
 
 # Types of Fixed Income Products
+* Loans
 * Government
     * Treasury bills (T-bill) 
     * Treasury notes (T-note)
