@@ -1,0 +1,1 @@
+Sharpe and Information Ratios
