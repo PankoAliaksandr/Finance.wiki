@@ -166,12 +166,25 @@ Assumptions
 * No corruption
 * No sanctions
 
+## Budget deficit
+* Perfect State no budget deficit (no unemployment, all companies and people pay taxes)
+* Budget deficit comes from enexpected expenditures (war, natural desaster, default of your borrower, miscalculation, steal by curruption)
+* To cover the deficit a government can:
+   * rise taxes (unpopular, since makes people instantly purer)
+   * issue local bond (popular, since you borrow in local currency and you can print this money later ;)
+   * take a loan from "best friend" (popular, since good conditions. Ex. Belarus-Russia, Greece-EU)
+   * issue bond in an international currecny (USD,EUR ect.) (unpopular, since the propability of default is much higher, you cannot cheat with currency manipulation, credit spread is probably high)
+
+
+
+
+
 ### Own currency
 * First let us separate 2 cases: 
    * independent currecny (can print money)
    * no own corrency
-* If you can print (and money 
-* How spred money after the issuence?
+* If you can print (delete) money you can manipulate exchange rate
+* How spread money after the issuence?
 * Quantitative easing?
 * 
 
