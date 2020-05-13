@@ -88,3 +88,14 @@ Assume here that a company has a strong, professional team -> the poducts are go
        * The same idea as issuing bonds, but is more efficient from a company's view. Lower costs for a company, but higher risks for a lender (since a lender has big exposure to a default risk from this client). That is why there are syndicated lones (splite a lone betweed several lenders to make is simple for a company and reduce the exposure)
 
 * Conclusion: company's money should constantly work being invested in assets. Liquid assets are vital for new projects, illiquid are vital for operations (survivorship) or potentially super profitable. IPO should be done when a company on a peak to have a bust! Later on use loans, if possible, if not, issue bonds. A company cares about it's stocks' price and rating to get new money chip.
+
+# Investors
+In the previous section I told that companies get money to grow and generate enough profit. Now the question is "who gives them money and why?"
+
+## Why to give anyone your money?
+In the following, charity reasons are excluded.
+* Using your money you can make your life better
+* There are 2 options, when you can make you life better:
+   * now (No save, no invest)
+   * later (Save or invest)
+
