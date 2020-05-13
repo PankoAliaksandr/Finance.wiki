@@ -89,6 +89,81 @@ Assume here that a company has a strong, professional team -> the poducts are go
 
 * Conclusion: company's money should constantly work being invested in assets. Liquid assets are vital for new projects, illiquid are vital for operations (survivorship) or potentially super profitable. IPO should be done when a company on a peak to have a bust! Later on use loans, if possible, if not, issue bonds. A company cares about it's stocks' price and rating to get new money chip.
 
+
+# Governments. Contry level
+We already discussed individuals and companies. Countries are very similar to a companies in some way, but very different in another. Let us discuss this in details.
+
+## Similarities
+* Governments = management
+* Stock holders = citizens
+* Governments have projects, the projects need money. If projects are successfull governments are reselected.
+* Countries also get money issuing bonds and have ratings
+* There is the same agent problem, since governments are temporary and corrupted.
+* There is a competition between countries, since exporter companies' problems leads to reduction of taxes income. Governments protect their taxes. Of course, a government can rise taxes, but this is super unpopular measures and will for sure lead to party change. So, in reality there is only one appropriate way: increase companies earnings -> increase taxes.
+* A company and a country both can disappear or default.
+
+## Differencies
+* Company can go bankrupt, a country cannot go bankrupt it can be conquered.
+* Country has power to do fiscal policy
+* Country must protect it's citizens
+* Country issues laws
+* Supply and sales involve different currencies
+
+## Why some countries live better than anothers
+* Rich country and rich people is, technically, not the same things. Corruption makes the difference.
+* Except of corruption, the difference in richness comes from the difference in:
+   * Historical reasons (wars)
+   * Natural resources (oil, coal..)
+   * Know-how (technology)
+   * Processes Efficiency
+   * Workers (population)
+
+### Historical
+* After a war one needs much time just to get up and to rebuild everything. When other countries develop tech. you just try to build a house...
+* If you was rich it is much simple to stay rich, since your money works always (loans for other countries etc.)
+
+### Natural resources
+If you have something, you need not to buy it -> money saved
+
+### Know-how (technology)
+* If you have advanced technology you do not need to buy it -> money saved.
+* Advanced technology is vital to protect you land in war and, more often, make your products more competitive in terms price/quality ratio.
+* If your products are too expensive nobody will buy it -> you do not have foreign currency to buy foreign goods.
+* If you cannot develop and sell something advanced, you have to sell raw resourses and then later to buy from yours resourses advanced products. This is super inefficient.
+
+### Workers
+* Education is the key for technology development. You will almost always lose competition untill you find a way to develop tech in-house. Exceptions are non-corrupted countries with super rich natural resourses (United Arab Emirates)
+* Even if you invite "clever" guys from abroad, you still need to solve 2 problems:
+   * These guys will spend money partially abroad
+   * You still have many "stupid" locals who are now unemployed. You need to spend a lot of money to somehow support them or solve new issues because of them (hello USA with 20+ mln homeless and unemployed!)
+* In case all are too educated, you can simply invite cheap "stupid" labor (Hi Germany and migrants). But this case does not force you to spend much more, it is much better.
+* Average age. It is very inefficient to have many retired people. Ideally, people should die just after retirement, or they should have very small income from a state.
+
+### Processes Efficiency
+* USSR Plan VS Free Market
+* Taxes scheme
+* Corruption
+* Stability (influence investment from abroad)
+
+## Summary
+To live better a country needs to:
+* avoid big wars on its territory (like Switzerland)
+* use efficiently all natural resourses (like arabs)
+* constantly develop technology (like USA and Japan)
+* Use efficiently your money (USA and WW1, WW2)
+* Create an efficient financial system
+* Educate labour market (Germany, Japan) or invite "clever guys" (USA, UK, Canada)
+* Support efficient market economy (All developed countries)
+* Fight with corruption (all developed countries)
+* Attract investments and international business, having stable political and economical situation. (like Switzerland)
+* Cut costs (no support retired and unemployed to much) (like Belarus)
+
+We can see that USA has such a great economy, but still some people there live bad. The reason is that they are stupid or lazy and make idiotic financial desicions like taking too many loans and consume too much... So overall culture is also important.
+
+## Financial Part in more details
+Let us answer the question: "How to build an efficient financial system?"
+* 
+
 # Investors
 In the previous section I told that companies get money to grow and generate enough profit. Now the question is "who gives them money and why?"
 
@@ -98,4 +173,53 @@ In the following, charity reasons are excluded.
 * There are 2 options, when you can make you life better:
    * now (No save, no invest)
    * later (Save or invest)
+* If one spends his money now he has no risk and no any inconvenience. (Ex. having a vacation now you are sure that you will have a rest now, later something can go wrong)
+* However, bad events (job lose, ect.) can ruin a life. Some saving are "must have" and these money should be easily available (money market instruments).
+* There is an obvious option: just keep it at home until requirement. However, there is one big problem doing so, namely **inflation**
 
+## Inflation
+Inflation is the growth of prices. This kills savings. But why inflation exists?
+* People are greedy in nature. We all want to live better -> have more (money).
+* In labor market there is competition among employers, since, as was mentioned above, the winner is the one with better team. So employers are ready to offer a bit more to hire a specialist.
+* Working for the same employer, people want to get more, since they believe that now they are more valuable for an employer and they need to see the development in life.
+* Additionally, prices for goods can rise because production costs rise. If currency depreciates import parts becomes much more expansive, or a conterparty can rise his prices.
+* All this pushes companies to rise prices, giving additional money to greedy managers and employees.
+* Moreover, for firms it is also beneficial when people consume now, since this pushes sales, generating more money.
+* But knowing that the prices are likely to rise in the future, employees willing to have higher salary to cover inflation.
+* This creates a loop.
+
+### Is inflation bad?
+* Actually small inflation is needed to stimulate an economy: people buy now -> companies have porfit -> something new is developed and there is money to pay employees.
+* Hyperinflation, however, is super destructive because
+   * Saving money in such conditions is stupid, people withdraw money from banks to spend it now or to convert in stable currency.
+   * When people withdraw money at the same time, any bank collapses -> hello financial crisis
+
+## Deflation
+It is not intuitive why it could be bad if prices go down. This process is deflation. Deflation is even worse than inflation and approximately the same as hyperinflation:
+* Deflation comes when companies cannot sell goods and start to compite by price (case of oversupply).
+* People see that prices go down, moreover companies cut expenditures (layoffs). This prevents people from buying.
+* Sales go down
+* The loop is completed
+
+## Summary Inflation, Deflation, Savings
+* People must save money for bad days
+* They afraid, however, inflation 
+* Small inflation is not bad, since it stimulates the economy
+* Hyper inflation is bad, since it causes financial crisis
+* Deflation is bad, since it causes enemployment -> social crises -> liquidity crisis
+
+## Investment
+* Investment is activity aimed at making more money in the future utilizing some money now.
+* Ther are 2 main reasons for investment:
+   * Fight against inflation (basically saving)
+   * Earn significantly more money
+
+## Players. Who gives the money?
+The ones, who have extra money and want to protect it against inflation or to earn more:
+* Households
+* Investment institutions (banks, funds)
+* Companies
+* Governments
+
+# Financial Market. Win-Win solution
+Financial market reallocates money from ones, who have more than required to ones, who needs money. This is in theory Win-Win solution. Getting some interest, suppliers protect their money from inflation and increase the amount. Borrowers use the resourses for development.
