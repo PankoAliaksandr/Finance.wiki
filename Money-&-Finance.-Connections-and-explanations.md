@@ -160,9 +160,23 @@ To live better a country needs to:
 
 We can see that USA has such a great economy, but still some people there live bad. The reason is that they are stupid or lazy and make idiotic financial desicions like taking too many loans and consume too much... So overall culture is also important.
 
-## Financial Part in more details
-Let us answer the question: "How to build an efficient financial system?"
+# Fiscal and Monetary Policy
+Let us answer the question: "How to build an efficient financial system? What actions can goverment and central bank use to regulate the economy?"
+Assumptions
+* No corruption
+* No sanctions
+
+### Own currency
+* First let us separate 2 cases: 
+   * independent currecny (can print money)
+   * no own corrency
+* If you can print (and money 
+* How spred money after the issuence?
+* Quantitative easing?
 * 
+
+
+* Define all mandatory payments: pensions, salaries, loans service
 
 # Investors
 In the previous section I told that companies get money to grow and generate enough profit. Now the question is "who gives them money and why?"
