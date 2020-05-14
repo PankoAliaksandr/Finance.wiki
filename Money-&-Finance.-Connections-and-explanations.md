@@ -232,10 +232,33 @@ Assumptions
 
 Conclusion: A Central Bank is a player, who regulates total amount of money in the system trying to avoid inflation and deflation. Idealy, stimulating all people to spend all money now and do not save. (USA case). In case of inflation we need to reduce total amount of money or increase production. In case of deflation we need to increase amount of money and force people to buy goods (and of course slow down production).
 
-## How Central Bank can execute these actions?
+## How Central Bank manage inflation and deflation?
 ### Fight with inflation
-* Option 1: Reduce amount of money. This is done via Banking System. Banks have an instruction to keep some money and not distribute it further.
-* Option 2: Increase production. To increase
+* Option 1: Reduce amount of money. This is done via Banking System. Banks have an instruction to keep some money and not distribute it further. Do not issue new loans. Force all players save money, pushing demand down.
+* Option 2: Increase production. To increase production one needs:
+    * technology (money)
+    * tools (money)
+    * employees (money)
+So, production companies should get new cheap money (loans). But if you make loans cheap for all this will push the inflation further.
+* Important note: There is too much money is the system (in real world) if and only if there is too few goods (underproduction, HI USSR!). That is almost unlikely that all rich people start spending like a crazy at the same time (only in times of hyper inflation, which makes it even harder).
+* Option 3: Reduce costs of production. Inflation can be caused by increaded production costs (import, difficulty)
+* Conclusion: To fight hyper inflation we need to increasee production (using addressed help to factories) and force people to save money (to gain some time). After the deposits maturity the total amount of money will significantly increase. If during this time not enough goods was produced, this runs the second wave of inflation. To make people save banks must offer high interest rate.
+
+### Why it is not enough goods?
+* Too many people (in reality is not true)
+* There is no possibility to produce enough:
+   * Not enough production tools
+   * Not enough resourses (import details)
+
+Conclusion: The inflation (people becomes poor) is caused by difficulty with import. Ex. (not enough details -> no products, no import cars -> the remaining becomes more expensive). Import is a potential problem...
+
+
+### Why we have difficulty with import?
+* To buy something you need to offer your counterparty something valuable FOR HIM. The problem with import means that we do not have enough valuable things for the exchange. In other words our products are not competitive (bad quality or too expensive)
+
+
+### Fight with deflation
+
    
 ## Banking System.Weak Point
 
