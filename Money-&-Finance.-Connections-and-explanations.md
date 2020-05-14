@@ -210,8 +210,33 @@ Assumptions
 * Banking System
 
 ## How Central Bank Appeared
-1. Gold as money (to less
-2
+0. Natural Exchange (to inconvenient)
+1. Gold as money (to less)
+2. Add silver (to less)
+3. Add copper (initially was by weight; all together to inconvenient)
+4. Give a king precious metals and get something more convenient instead (say, coins with numbers). Only king can produce this money. (still inconvenient)
+5. Do the same with paper money.
+6. One problem: how to control production? How much money is required?
+   * Assume everyone has 10 pc. of money
+   * water, meal are house are required (costs: 1,2,7)
+   * Assume everyone has 100 pc. of money but the number of goods are the same (everyone needs them)
+   * Fist customers buy more items -> there is a deficit -> prices are going up until equilibrium is not achieved (10,20,70 because the relevant value is constant: house is always more valuable than a cap of water) (inflation)
+   * Then why we need so big numbers (you cannot buy anything for 1pc)? Denomination comes to make 10 -> 1, 20 -> 2 ...
+   * Is that initial state? Not really. Now there are people with several houses and there are one without houses. This leads to inequality.
+   * What if ther is not enough money in the system? Some goods cannot be bought (just because no money) -> no additional production, but still there is deficit. Production stops, people are angry, deflation cycle comes.
+**Conclusion: In the economy should be enough money to buy all goods but no more. Moreover, this amount should be distributed among people to avoid the deficit.**
+
+7. Assume that the amount of money issued exactly equals the total price of goods. After some time the equilibrium always disappers, since there are people, who accumulate money (savers) -> real available money are not enough in the system -> one need to inject more money to let the economy work (avoid a crisis)
+8. However, now the total amount is more than required -> this will lead to inflation shock as soon as the savers start spend saved money.
+9. An inflation shock is very painful for poor people -> leads to instability and inflation cycle.
+
+Conclusion: A Central Bank is a player, who regulates total amount of money in the system trying to avoid inflation and deflation. Idealy, stimulating all people to spend all money now and do not save. (USA case). In case of inflation we need to reduce total amount of money or increase production. In case of deflation we need to increase amount of money and force people to buy goods (and of course slow down production).
+
+## How Central Bank can execute these actions?
+### Fight with inflation
+* Option 1: Reduce amount of money. This is done via Banking System. Banks have an instruction to keep some money and not distribute it further.
+* Option 2: Increase production. To increase
+   
 ## Banking System.Weak Point
 
 
