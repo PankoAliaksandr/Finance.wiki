@@ -252,12 +252,40 @@ So, production companies should get new cheap money (loans). But if you make loa
 
 Conclusion: The inflation (people becomes poor) is caused by difficulty with import. Ex. (not enough details -> no products, no import cars -> the remaining becomes more expensive). Import is a potential problem...
 
-
 ### Why we have difficulty with import?
 * To buy something you need to offer your counterparty something valuable FOR HIM. The problem with import means that we do not have enough valuable things for the exchange. In other words our products are not competitive (bad quality or too expensive)
 
-
 ### Fight with deflation
+* This is ususally connected to overproduction. To make people buy stuff, Central Bank pushes interest rates down to demotivate people save money and stimulate players to take lones. All this pushes consumption -> creates inflation.
+* Additionally, to fight overproduction a company/state can increase export.
+* To increase export products must be either better or cheaper.
+* To make products better one needs techlonogy
+* To make products cheaper one needs to reduce costs or to reduce profits
+* To reduce costs one can make processes efficient or pay employees less (in local currency).
+* There are 2 ways to reduce profits: 
+    * in local currency (this pushes Deflation further)
+    * in international currency  (this helps against local deflation)
+* **Conclusion: To fight with deflation one needs to make interest rates lower and increase export (by depreciation local currency)**
+ 
+# Currency
+* To fight inflation caused by shortage of import details, one need to get foreign currency (sale more)
+* To fight deflation (one possible way) one can depreciate local currency, making goods cheapper and sale more
+* This means that for both inflation and deflation local currency depreciation helps
+* The problem here is that in this case local people always becoming poorer
+
+## How to depreciate a currency
+* If you just print morey and let banks to sell it exchanging with foreign currency, your currency depreciates.
+* If your products (physical/financial) are not valuable for foreigners -> depreciation
+* Making physical products unvaluable is counterproductive (not feasible solution)
+**Conclusion: to depreciate a currency one needs to print money or make financial products (say,government bonds) less attractive. Locals become poor!**
+
+## How to appreciate a currency
+* Reduce amount of money
+* Make products more attractive (both financial and physical)
+* physical: better or cheaper -> techlogy and/or efficincy of production
+* financial: ex. higher interst rate in local currency
+
+## 
 
    
 ## Banking System.Weak Point
