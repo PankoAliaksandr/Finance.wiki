@@ -160,11 +160,7 @@ To live better a country needs to:
 
 We can see that USA has such a great economy, but still some people there live bad. The reason is that they are stupid or lazy and make idiotic financial desicions like taking too many loans and consume too much... So overall culture is also important.
 
-# Fiscal and Monetary Policy
-Let us answer the question: "How to build an efficient financial system? What actions can goverment and central bank use to regulate the economy?"
-Assumptions
-* No corruption
-* No sanctions
+# Financial Problems
 
 ## Budget deficit
 * Perfect State no budget deficit (no unemployment, all companies and people pay taxes)
@@ -175,7 +171,48 @@ Assumptions
    * take a loan from "best friend" (popular, since good conditions. Ex. Belarus-Russia, Greece-EU)
    * issue bond in an international currecny (USD,EUR ect.) (unpopular, since the propability of default is much higher, you cannot cheat with currency manipulation, credit spread is probably high)
 
+## Crisises
+Why come crisises?
+* wars, natural desasters (events)
+* oversupply (cyclical)
+* financial (mismanagement)
 
+### Overproduction/Oversupply
+* It is always relative to demand (not absolute)
+* Caused by over investment in productive capacity
+* Works in the same way as with deflation: Overproduction -> reduce production -> Reduction in employment-> Reduces consumption. As overproduction is the excess of production above consumption, this reduction in consumption worsens the problem. This creates a "feed-back loop" or "vicious cycle".
+* **Overproduction causes deflation, unemployment and drop in companies' earnings.**
+
+### Financial Crisises
+The scheme is always the same and very simple: at some moment somebody cannot pay money back (meet his obligation = default).
+* A debt is a consequence of a budget deficit (this is relevant for any level). 
+* When a country has a debt there is only 3 ways to resolve the issue:
+   * Correct: spend less than earn and pay back the loan (normally, leads to harder life for people -> unpopular among politicians)
+   * Just do not pay back anything. (unpopular, since this leads to clearly bad consequences just after default. Too fast)
+   * Take another loan to pay back the initial one (always used, since the problems will come much later "not my problem anymore")
+* This leads to constant increase in debt and one day a borrower defaults.
+* Systemic risk: If a big player defaults this lead to "domino effect". In multiple cases for companies serious default leads to bankruptcy -> unemployment and total taxes amount reduction -> deflation loop -> drop in GDP -> general recession
+* Important note: There is a gold rule: "Rich becomes richer, pour becomes pourer". A drop in GDP is a very bad sign.
+
+### Why drop in GDP is bad?
+* Drop in GDP means that the economy slows down -> becomes weaker -> unreliable in tearm of possibility of default -> Nobody wants to invest -> No resourses for development -> Country goes to poor world -> Dead End
+
+
+# Fiscal and Monetary Policy
+Let us answer the question: "How to build an efficient financial system? What actions can goverment and central bank use to regulate the economy?" "How to fight with crisises?"
+Assumptions
+* No corruption
+* No sanctions
+
+## Main Players
+* Central Bank
+* Government
+* Banking System
+
+## How Central Bank Appeared
+1. Gold as money (to less
+2
+## Banking System.Weak Point
 
 
 
