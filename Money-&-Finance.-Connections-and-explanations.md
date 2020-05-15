@@ -285,7 +285,32 @@ Conclusion: The inflation (people becomes poor) is caused by difficulty with imp
 * physical: better or cheaper -> techlogy and/or efficincy of production
 * financial: ex. higher interst rate in local currency
 
-## 
+## Monetary Policy
+* Central Bank has it's own balance sheet.
+It is a set of actions done by Central Bank to manage the economy:
+* modifying the interest rate -> cheap/expensive money
+* buying or selling government bonds (open market operations, quantitative easing) -> directly change money supply
+* regulating foreign exchange rates 
+* Changing the amount of money banks are required to maintain as reserves.
+
+### Basic Scheme
+* Target and Axiom: Total number of money issues by Central Bank(CB) must be equal to total coast of created goods
+1. Company says: " I will create new products. To do this I need some money. Profit will be 30%"
+2. Banks say: "Ok. I will give you money" -> "Bank asks CB to give some money"
+3. Technically to maintain the balance interest rate should also be 30%, but not all borrowers actually make profits...
+4. Aggregating all companies CB predicts nominal GDP growth, say 5%. This implies that some companies indeed make 30% but many just go bankrupt and lose money.
+5. If next year we have GDP 5% bigger we need to have 5% bigger amount of money (totally). But where can I find these +5% if these money have not even been created jet???
+6. To provide this amount CB borrows money, issuing bonds.
+7. When the maturity comes, CB must pay 5% more (just creating this money) -> borrowers can use this 5% of money to pay back to banks (lenders) -> commercial banks return debt to CB -> CB has zero balance (perfect!)
+
+Conclusion: 
+
+## Fiscal Policy
+
+### Quantitative Easing
+* Quantitative easing (QE) is a form of monetary policy used by central banks as a method of quickly increasing the domestic money supply and spurring economic activity.
+* Quantitive easing usually involves a country's central bank purchasing longer-term government bonds, as well as other types of assets, such as mortgage-backed securities (MBS).
+* In response to the economic shutdown caused by the COVID-19 pandemic, on March 15, 2020, the U.S. Federal Reserve announced a quantitive easing program that amounted to over $700 billion.
 
    
 ## Banking System.Weak Point
