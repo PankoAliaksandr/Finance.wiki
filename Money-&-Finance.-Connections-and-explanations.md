@@ -303,14 +303,45 @@ It is a set of actions done by Central Bank to manage the economy:
 6. To provide this amount CB borrows money, issuing bonds.
 7. When the maturity comes, CB must pay 5% more (just creating this money) -> borrowers can use this 5% of money to pay back to banks (lenders) -> commercial banks return debt to CB -> CB has zero balance (perfect!)
 
-Conclusion: 
+**Conclusion: This section showed that being managed correctly it is possible to avoid credit crisis. CB gives and borrows money at the same time with different interest rates to maintain required amount of money.**
 
-## Fiscal Policy
+### Advanced Scheme
+* Because of mismanagement or some other events comes crisis (inflation/deflation)
+* In case of inflation:
+   * First, increase interest rate -> commercial banks increase interest rates making deposits more attractive and loans less attractive -> people bring more money to banks (save) -> CB makes banks increase reserves (take deposites, but do not give new loans)
+   * Note: you can always make interst rate higher.
+* In case of deflation:
+   * Just make interst rates lower -> cheaper loans -> more money for buying -> push prices up.
+   * But what if interest rates are already around zero???
+   * Technically, you cannot make interest rates significantly lower than zero, since then people just store the money in house. There is some storage costs and inconvenience that is why some negative rates are possible.
+   * Then CB starts buying government and companies obligations.
+
+### Small Example
+* Assume Company A must return debt and pay to employees.
+* Company A cannot do it since cannot produce some goods, because company B cannot produce details for company A
+* Company B cannot produce details for company A, since it has not raw material from Company C
+* Company C cannot produce raw material, since the Tool is brocken and it need to buy a new one
+* Company C cannot sell a bond (take a loan), since public believes it will go bankrupt.
+* CB buys this bond -> Money to C -> raw to B -> details to A -> products to people -> Money to A and employees -> Money 
+distributed.
 
 ### Quantitative Easing
 * Quantitative easing (QE) is a form of monetary policy used by central banks as a method of quickly increasing the domestic money supply and spurring economic activity.
 * Quantitive easing usually involves a country's central bank purchasing longer-term government bonds, as well as other types of assets, such as mortgage-backed securities (MBS).
 * In response to the economic shutdown caused by the COVID-19 pandemic, on March 15, 2020, the U.S. Federal Reserve announced a quantitive easing program that amounted to over $700 billion.
+
+## Fiscal Policy
+* Manage Tax rate
+  * Tax up -> less money supply -> lower inflation
+  * Tax down -> more money supply -> higher prices(lower deflation)
+* Increase/Decrease Government Spendings (for some projects). Works in the same way.
+* There are problems with fiscal policy:
+  * It should be right in time ( it takes time to start a project, can be already wrong time)
+  * temporary (government spending can hurt private sector)
+  * targeted ( if a project requires wrong people it does not solve unemployment and takes money from private sector)
+  * tax cuts and higher spending -> budget deficit -> lower investment -> default (Argentina)
+  * Fiscal policy can lead to inflation  and frequently offset by Central Bank or real actions of people( they do not spend but just save!)
+
 
    
 ## Banking System.Weak Point
