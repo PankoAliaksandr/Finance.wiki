@@ -1,0 +1,10 @@
+# Portfolio Managent
+1. EQS - screening
+2. EQBT - backtesting
+3. WATS - watchlist analytics
+4. BI - Bloomberg Inteligence - Compare companies within an industry and get the industry trends
+5. FA - Financial Analysis - Company financial statements
+6. EQRV - Equite relative valuation - Compare a company wiht peers
+7. GF - Graph Fundamentals
+8. PRTU - Portfolio Administration (Create a portfolio)
+9.  PORT - Analyse a portfolio Performance (Main Characteristics: Div Yield, PE etc; Historical Performance; Statistical Summary; Attribution - from where comes under- or outperformace; Intraday; TE volatility, VaR, Scenarios
