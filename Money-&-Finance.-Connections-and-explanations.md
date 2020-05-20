@@ -342,24 +342,6 @@ distributed.
   * tax cuts and higher spending -> budget deficit -> lower investment -> default (Argentina)
   * Fiscal policy can lead to inflation  and frequently offset by Central Bank or real actions of people( they do not spend but just save!)
 
-
-   
-## Banking System.Weak Point
-
-
-
-### Own currency
-* First let us separate 2 cases: 
-   * independent currecny (can print money)
-   * no own corrency
-* If you can print (delete) money you can manipulate exchange rate
-* How spread money after the issuence?
-* Quantitative easing?
-* 
-
-
-* Define all mandatory payments: pensions, salaries, loans service
-
 # Investors
 In the previous section I told that companies get money to grow and generate enough profit. Now the question is "who gives them money and why?"
 
@@ -419,3 +401,30 @@ The ones, who have extra money and want to protect it against inflation or to ea
 
 # Financial Market. Win-Win solution
 Financial market reallocates money from ones, who have more than required to ones, who needs money. This is in theory Win-Win solution. Getting some interest, suppliers protect their money from inflation and increase the amount. Borrowers use the resourses for development.
+
+## Banking System.Weak Point
+* Financial Market is general is responsible for the money distribution. It puts money most efficiently taking from losers and investing into the winners.
+* Banking system is responsible for the operations execution, but what is more importent here for investment itself.
+* There are many investment banks who create different investment products to generate profits.
+* In case of instability banks are the weakest points in the financial system.
+
+
+# Instruments
+* Simple loans appeared, first without interest rate (friend to friend)
+* If I do not know you, why should I help? Interest rate appeared
+* Some people understood that it could be a business. First loan-only businesses appeared (Credit)
+* The business was successful, was not enough own money to invest. Deposits appeared
+* Risk management via colleteral was also introduced.
+* At the same time to run a new business several partners just invest their own money and then later divided the profits accordingly. When somebody wanted to join or to sale his part it was inconvenient, so stocks have been developed to easily find investors and make in- out- process faster and easier.
+* Since some people wanted to go out, some in exchanges appeared.
+* To find money for a war or a big project governments issues bonds (borrow from people).
+* Companies also realized that it can work for them.
+* Ideas or credit spreads and ratings appeared.
+* For fermers winter period was supper unproductive, since they couldn't sale and plan normally.
+* Fermers start to negotiate future sales in advanced to plan their spendings. However it was not reliable.
+* Forward contracts have been developed. Now both sides were secured.
+* However, plans change, so it was to inefficient to freeze money without an option to save at least some. Moreover it was difficult to maintain different type of contracts. Futures appeared to provide standardized contracts letting a saler to sale partially and more efficiently on market.
+* Banks issued many morgages and doing so frozen much money. To avoid this, they developed securitization: many borrowers are aggregated to stabilize the cash flow and backed by this cash flow new financial instrument is issued. This instrument lets banks to get money now and buyers (investors) to wait a bit and have money from the morgages.
+* Since it was always the credit risk (default risk) the insurance was developed. First against death, robbery etc. but later against financial problems. CDS (credit default swaps) were introduced.
+* Having futures, some people start gambling to gain some money as speculators. And one day, they come to the idea that it would be perfect if you could cancel the contract if you want. It can be also used as a hedge against unpredictable events. Options was suggested. The task was just to price is correctly.
+* Finally, as a protection swaps was invented. With fixed to float interest rate swap for instance 2 companies can do netting and hedge their positions.
