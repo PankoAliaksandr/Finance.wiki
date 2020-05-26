@@ -8,3 +8,10 @@
 7. GF - Graph Fundamentals
 8. PRTU - Portfolio Administration (Create a portfolio)
 9.  PORT - Analyse a portfolio Performance (Main Characteristics: Div Yield, PE etc; Historical Performance; Statistical Summary; Attribution - from where comes under- or outperformace; Intraday; TE volatility, VaR, Scenarios
+10. WEI - world equity indices
+11. EMWQ - emerging markets equity indices
+12. WM - world market trends (map)
+13. MEMB - members of an index
+14. TRA - total returns of an index reinvesting dividends
+15. EVTS - event/ernings statement
+
