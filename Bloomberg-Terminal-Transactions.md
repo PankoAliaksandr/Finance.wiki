@@ -14,4 +14,10 @@
 13. MEMB - members of an index
 14. TRA - total returns of an index reinvesting dividends
 15. EVTS - event/ernings statement
+16. ECST - economic growth
+17. CPI YOY Index - inflation
+18. GDP CYOY Index - GDP
+19. NFP TCH Index - nonfarm payrolls (enemployment)
+20. On GP function you can add US recession
+21. NAPMPMI Index - ISM PMI index
 
