@@ -1,5 +1,5 @@
 # Portfolio Managent
-1. EQS - screening
+1. EQS - screening -> apply filters to create a set of securities
 2. EQBT - backtesting
 3. WATS - watchlist analytics
 4. BI - Bloomberg Inteligence - Compare companies within an industry and get the industry trends
@@ -20,4 +20,7 @@
 19. NFP TCH Index - nonfarm payrolls (enemployment)
 20. On GP function you can add US recession
 21. NAPMPMI Index - ISM PMI index
+22. SECF - security finder
+23. FTW - factors to watch
+24. 
 
